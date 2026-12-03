@@ -27,6 +27,7 @@ Each of these compares the manual `for` version with the method version.
 | [Summing all prices with an accumulator](notes/array-methods/reduce.md) | `reduce` |
 | [Group by category](notes/array-methods/reduce.md) | `reduce` |
 | [Checking if one or all items match a condition](notes/array-methods/some-and-every.md) | `some`, `every` |
+| [Sort](notes/array-methods/sort.md) | `sort` |
 
 ### Destructuring
 
